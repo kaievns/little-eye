@@ -2,6 +2,8 @@
 
 An ulta-compact and BOM optimised break-out PCB for the pmw3610 optical sensor
 
+**WARNING**: uses 0402 components, not meant for hand soldering!
+
 ![](./3d-render.png)
 
 ## Copyright & License
