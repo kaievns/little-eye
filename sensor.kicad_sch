@@ -2437,7 +2437,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_Wuerth:Wuerth_WR-WTB_64800611622_1x06_P1.50mm_Vertical"
+		(property "Footprint" "Hirose_FH19C-6S-0.5SH_1x06:Hirose_FH19C-6S-0.5SH_1x06"
 			(at 180.34 125.73 0)
 			(effects
 				(font
@@ -2456,6 +2456,15 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x06, script generated"
+			(at 180.34 125.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C424651"
 			(at 180.34 125.73 0)
 			(effects
 				(font
